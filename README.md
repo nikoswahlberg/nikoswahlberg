@@ -1,41 +1,44 @@
 # Hi, I'm Nikos Wahlberg 👋
 
-I am a Master's student at **Aalto University** focused on the intersection of **Energy Markets and Computational Finance**. My background bridges the gap between technical power systems engineering and the computational methods required for modern power trading and market analysis.
+I'm a Master's student at **Aalto University**, working where **energy markets meet computational finance**.
 
-### 🚀 What I'm Doing
+🎯 **Open to:** Master's thesis positions and trainee or analyst roles for 2027 in energy trading, market analysis and quantitative finance.
 
-*   🔭 **MSc in Advanced Energy Solutions** at Aalto University, majoring in Energy Systems and Markets with a minor in Computational Finance and Risk Management.
-*   📊 **Research:** Worked as a Research Assistant at Aalto, conducting a quantitative study on short-run electricity demand response across six Finnish customer sectors — building a Python data pipeline on Fingrid, ENTSO-E and FMI data and applying OLS regression across temperature regimes.
-*   🛠️ **Data Engineering:** Completed an intensive training program at Skillio, gaining expertise in ETL pipelines, Azure, Databricks, and GenAI.
-*   💡 **Energy Optimization:** Previously managed energy efficiency and IoT-based heating optimization projects across Scandinavia at **Danfoss Climate Solutions**.
+### 🚀 Background
 
-### 📚 Current Coursework
-
-*   **Energy:** Energy Markets, Power Systems, Electricity Distribution and Markets, Smart Grid, Energy System Modelling and Optimization, Renewable Energy Engineering.
-*   **Finance:** Financial Risk Management with Derivatives (1 & 2), Machine Learning in Financial Risk Management, Investment Science.
-*   **Statistics:** Prediction and Time Series Analysis, probability and statistics with **R**.
+- 🔭 **MSc in Advanced Energy Solutions** at Aalto University, majoring in Energy Systems and Markets with a minor in Computational Finance and Risk Management.
+- 📊 **Research:** As a Research Assistant at Aalto, quantified the short-run price response of electricity demand across six Finnish customer sectors, building a Python pipeline on Fingrid, ENTSO-E and FMI data and applying OLS regression across temperature regimes. Key finding: the price response of electrically heated apartments is statistically significant and strengthens below 0 °C, while EV charging is structurally price-inelastic.
+- 🛠️ **Data Engineering:** Completed an intensive training program at Skillio in ETL pipelines, Azure, Databricks and GenAI. Built an Azure Databricks medallion pipeline (bronze → silver → gold) feeding Power BI, and LLM chatbots on Azure AI Foundry.
+- 💡 **Energy Optimization:** Previously managed energy efficiency and IoT-based heating optimization projects across the Nordics at **Danfoss Climate Solutions (Leanheat)**, and built Airtable tools for daily operations management, with reporting views for customers, leadership and sales.
+- 🏭 **Operations:** Earlier, Foreman at **Neste's Kilpilahti oil refinery**.
 
 ### 💻 Featured Projects
 
-*   ⚡ **Limit Order Book Simulator (C++)** — high-performance matching engine benchmarked at ~10M events/s, with a WebAssembly browser demo.
-*   📈 **Nordic Electricity Price Dashboard** — FastAPI + SQLite + Chart.js app with ARIMA forecasting and multi-area Nord Pool comparison.
-*   🔋 **BRP Trading Simulation** — balance responsible party platform modelling a physical portfolio (wind, residential load, BESS) with the three-position framework.
-*   💶 **BESS Revenue & DCF Analysis** — battery storage revenue pipeline targeting Finnish reserve markets (FCR-N, FCR-D, mFRR).
-*   🤖 **Agentic Services (FastAPI)** — meeting-notes pipeline and CRM enrichment agent built with LLM tooling.
+- ⚡ **[Nordic Power Brief](https://github.com/nikoswahlberg/Nordic-Power-Brief)** — automated morning brief for the Finnish day-ahead market. A GitHub Actions job pulls ENTSO-E prices, validates them, solves the optimal schedule for a 1 MW / 2 MWh battery exactly with dynamic programming, and publishes the P&L report to GitHub Pages. No server, no database.
+- 📈 **[Limit Order Book Simulator (C++20)](https://github.com/nikoswahlberg/Order-book)** — matching engine modeled on a power-exchange order book, with price-time priority, limit and market orders, and O(1) average cancellation. Sustains 10,4 million events/s with 83 ns median matching latency on a single Apple M3 Pro core; the same engine is compiled to WebAssembly for an in-browser demo.
+- 🔋 **[30 MW BESS Revenue & Investment Analysis](https://github.com/nikoswahlberg/30-MW-BESS-Analytics)** — state-of-charge simulation of a 30 MW / 36 MWh battery across Finnish reserve markets (FCR-N, FCR-D, mFRR) on Fingrid data, valued with a 20-year DCF. A 2026 stress test re-runs the case on H1-2026 prices: capacity prices fell 59–78 % and project IRR drops from 32,5 % to about 4 %.
+- 🌬️ **[Finnish Wind Capture Price Analysis](https://github.com/nikoswahlberg/Capture-Price-Analysis)** — ENTSO-E pipeline measuring the cannibalization effect: wind capture price against the baseload price, plus an hourly heatmap of battery charge and discharge windows.
+- 🏦 **[Loan Default Risk Model](https://github.com/nikoswahlberg/loan-risk-analysis)** — logistic regression vs. gradient boosting on loan-level data, with stratified cross-validation for an imbalanced target, leaky columns identified and excluded, and tests run in CI.
+
+🔒 Also in progress, not public yet: a BRP trading simulation (wind, residential load and BESS under the three-position framework), a Nordic electricity price dashboard with ARIMA forecasting, and FastAPI agentic services.
+
+### 📚 Relevant Coursework
+
+- **Energy:** Energy Markets, Power Systems, Electricity Distribution and Markets, Smart Grid, Energy System Modelling and Optimization, Renewable Energy Engineering.
+- **Finance:** Financial Risk Management with Derivatives (1 & 2), Machine Learning in Financial Risk Management, Investment Science.
+- **Statistics:** Prediction and Time Series Analysis, probability and statistics with **R**.
 
 ### 🛠 Tech Stack
 
-*   **Programming:** Python, SQL (PostgreSQL), C/C++, R, ETL pipelines, REST APIs, FastAPI, Git.
-*   **Data & Cloud:** Microsoft Azure, Azure AI Foundry, Databricks, PowerBI, BigQuery, Docker.
-*   **Engineering & ERP:** Salesforce, Airtable (Custom ERP), MATLAB, SolidWorks.
-*   **Finance:** Machine Learning in Financial Risk Management, Derivatives, and Investment Science.
+- **Languages:** Python, SQL (PostgreSQL), C/C++, R, Swift, MATLAB.
+- **Data & ML:** pandas, NumPy, scikit-learn, Plotly, matplotlib, entsoe-py.
+- **Engineering:** ETL pipelines, REST APIs, FastAPI, Docker, Git, GitHub Actions, pytest, CMake, WebAssembly (Emscripten).
+- **Cloud & BI:** Microsoft Azure, Azure AI Foundry, Databricks, Power BI, BigQuery.
+- **Market data:** ENTSO-E Transparency Platform, Fingrid Open Data, FMI.
+- **Business tools:** Airtable (custom ERP), Salesforce.
 
 ### 📫 Connect with me
 
-*   📍 Based in **Helsinki, Finland**
-*   🔗 [LinkedIn](https://linkedin.com/in/nikos-wahlberg)
-*   🎾 **Off-duty:** You can find me at the tennis court!
-
----
-
-*"Goal-driven, detail-oriented, and bridging the gap between energy technology and finance."*
+- 📍 Based in **Helsinki, Finland**
+- 🔗 [LinkedIn](https://linkedin.com/in/nikos-wahlberg)
+- 🎾 **Off-duty:** on the tennis court, and building [String Tracker](https://github.com/nikoswahlberg/string-tracker), an iPhone app that tells me when to restring.
